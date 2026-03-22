@@ -1,26 +1,72 @@
 <!DOCTYPE html>
-<html>
+<html >
 <head>
-<title>Mi Portafolio</title>
+  <title>Portafolio - Luis Rodriguez</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      padding: 2rem;
+      background-color: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    .proyectos {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .proyecto {
+      background: #fff;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .proyecto h3 {
+      margin-top: 0;
+    }
+    .proyecto a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-weight: bold;
+    }
+    .proyecto a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
-
 <body>
 
-<h1>Luis Rodriguez - Desarrollador Web</h1>
+  <header>
+    <h1>Luis Rodriguez</h1>
+    <p>Desarrollador Web</p>
+  </header>
 
-<h2>Proyectos</h2>
+  <section class="proyectos">
+    <div class="proyecto">
+      <h3>Sistema de Garantías</h3>
+      <p>Sistema para registrar solicitudes de crédito.</p>
+      <a href="#">Ver Demo</a>
+    </div>
 
-<div>
-<h3>Sistema de Garantías</h3>
-<p>Sistema para registrar solicitudes de crédito.</p>
-<a href="#">Ver Demo</a>
-</div>
-
-<div>
-<h3>Kiosco de Escaneo</h3>
-<p>Sistema que escanea cédulas y guarda datos en Excel.</p>
-<a href="#">Ver Demo</a>
-</div>
+    <div class="proyecto">
+      <h3>Kiosco de Escaneo</h3>
+      <p>Sistema que escanea cédulas y guarda datos en Excel.</p>
+      <a href="#">Ver Demo</a>
+    </div>
+  </section>
 
 </body>
 </html>
